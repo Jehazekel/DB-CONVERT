@@ -1,5 +1,5 @@
 # Firebase Studio
 
-This is a NextJS starter in Firebase Studio.
+This is a generated project using Firebase Studio to create a sql convertor .
 
-To get started, take a look at src/app/page.tsx.
+Only the Oracle -> Postgres is tested for stored procs  
